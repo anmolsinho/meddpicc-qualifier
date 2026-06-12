@@ -1,0 +1,26 @@
+Discovery + demo recap — Project Meridian (FICTIONAL / SYNTHETIC)
+Account: Northwind Financial (mid-size regional insurer, ~$2.4B revenue)
+Date: last Tuesday
+
+Met with Dana Okoro (VP, Claims Operations) and two of her ops managers.
+Dana owns a $9M annual claims-processing budget and is under board
+pressure to cut cycle time after a bad customer-sat quarter. She said
+average first-notice-of-loss handling is 6.5 days and she wants it under
+2. That's the number she's measured on this year.
+
+We walked through the agentic claims-triage workflow. Dana got animated
+when she saw the auto-routing demo and said "this is exactly the kind of
+thing my team has been asking for." One of her managers, Raj, pushed back
+hard on data security and integration with their legacy Guidewire stack.
+
+Dana mentioned the CFO, Mark Liu, "controls anything over $250K" and that
+our likely deal lands around $400K. She has not introduced us to Mark yet.
+She said procurement "usually takes 8-10 weeks" and that legal review of
+the DPA is "the part that always drags."
+
+Competitively: they currently use a legacy RPA tool (didn't name which)
+and Dana said another vendor — she thinks it was one of the big platform
+players — demoed "something similar" a month ago but "it felt heavier."
+
+Next step: Dana agreed to a follow-up technical session with Raj's team
+in two weeks. No date locked yet.
